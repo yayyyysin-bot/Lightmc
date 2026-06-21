@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Light Network</title>
+<style>
+body{margin:0;font-family:tahoma;background:#0f0f1a;color:#fff}
+#loader{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#000;z-index:9999;font-size:32px;color:gold}
+header{padding:25px;text-align:center;background:#111;color:gold}
+nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;background:#1b1b2b;padding:10px}
+nav a{color:white;text-decoration:none}
+.container{max-width:1100px;margin:auto;padding:20px}
+.cards{display:flex;flex-wrap:wrap;gap:15px;justify-content:center}
+.card{background:#1c1c2c;padding:20px;border-radius:12px;width:240px}
+.btn{display:inline-block;padding:10px 15px;background:gold;color:black;text-decoration:none;border-radius:8px}
+input{padding:10px;width:220px}
+footer{text-align:center;padding:20px;background:#111;margin-top:20px}
+</style>
+ <style>
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    font-family:tahoma;
+    background:#0f0f1a;
+    color:white;
+}
+</style> 
+</head>
+<body>
+<div id="loader">⚡ Light Mc</div>
+
+<header>
+<h1>LIGHT Mc</h1>
+<p>سرور Light MC - سرور، پوینت، هکس و فروشگاه رنک</p>
+</header>
+
+<nav>
+<a href="#about">معرفی</a>
+<a href="#links">سرویس‌ها</a>
+<a href="#contact">ارتباط</a>
+<a href="#login">ورود</a>
+</nav>
+
+<div class="container">
+<section id="about">
+<h2>درباره ما</h2>
+<p>لایت نتورک مجموعه‌ای از سرویس‌های ماینکرفتی شامل سرور، فروشگاه رنک، سیستم پوینت و ابزار هکس است.</p>
+<button class="btn" onclick="copyIP()">🚀 Play Now</button>
+</section>
+
+<section id="links">
+<h2>سرویس‌ها</h2>
+<div class="cards">
+<div class="card"><h3>💎 Rank Shop</h3><a class="btn" href="https://yayyyysin-bot.github.io/Lighttop/">ورود</a></div>
+<div class="card"><h3>🪙 Point</h3><a class="btn" href="https://yayyyysin-bot.github.io/Point/">ورود</a></div>
+<div class="card"><h3>🌈 Hex</h3><a class="btn" href="https://yayyyysin-bot.github.io/Hex/">ورود</a></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>ارتباط با ما</h2>
+<p>روبیکا: @yasin_fcfc</p>
+<p>روبیکا: @mahradrtx</p>
+<p>Discord: discord.gg/lightmc</p>
+<p>Rubika: Lightmc_IR</p>
+</section>
+
+<section id="login">
+<h2>حساب کاربری</h2>
+<input id="name" placeholder="نام کاربری">
+<button class="btn" onclick="saveUser()">ذخیره</button>
+<p id="welcome"></p>
+</section>
+</div>
+
+<footer>© 2026 Light Network</footer>
+
+<script>
+setTimeout(()=>document.getElementById('loader').style.display='none',1800);
+
+function copyIP(){
+navigator.clipboard.writeText('play.lighttop.ir');
+say('IP کپی شد!');
+}
+
+function saveUser(){
+let n=document.getElementById('name').value;
+localStorage.setItem('light_user',n);
+showUser();
+}
+
+function showUser(){
+let n=localStorage.getItem('light_user');
+if(n) document.getElementById('welcome').innerText='خوش آمدی '+n;
+}
+showUser();
+</script>
+</body>
+</html>
